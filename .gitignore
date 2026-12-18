@@ -1,0 +1,87 @@
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Editors / IDE ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.qodo/
+*.swp
+*.swo
+*~
+
+# ── Factory AI ───────────────────────────────────────────────────────────────
+.factory/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+env/
+*.local
+*.whl
+
+# ── Environment / Secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+**/config/credentials.json
+*.pem
+*.key
+
+# ── Monorepo template (reference only, not for deployment) ───────────────────
+ve-lyra-monorepo-template/
+
+# ── Node / Frontend ─────────────────────────────────────────────────────────
+node_modules/
+.next/
+.vercel/
+dist-ssr/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Database / Storage ───────────────────────────────────────────────────────
+*.db
+*.sqlite3
+storage/uploads/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Cloud / deployment artifacts ───────────────────────────────────────────────
+.env.cloud
+
+# ── Terraform ────────────────────────────────────────────────────────────────
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# ── Coverage / Test ──────────────────────────────────────────────────────────
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+.pytest_cache/
+
+# ── Misc ────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+
+# ── Brochures (kept local, not pushed) ───────────────────────────────────────
+docs/*BROCHURE*.doc
+docs/*BROCHURE*.html
+docs/*BROCHURE*.pdf
